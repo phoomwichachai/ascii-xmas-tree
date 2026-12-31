@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ascii xmas diorama</title>
+  <meta name="description" content="คริสต์มาสไดโอรามา ASCII ที่ค่อย ๆ สร้างตัวเองขึ้นมา พร้อมของขวัญ รถไฟของเล่น กระดิ่ง และซานต้าบนเลื่อนกวางเรนเดียร์" />
+  <meta name="theme-color" content="#04070a" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="stage" id="stage">
+      <canvas id="sky" aria-label="ascii christmas tree"></canvas>
+
+      <div class="hud" aria-hidden="true">
+        <div class="hud-top">
+          <span class="brand">ascii<i>·</i>xmas</span>
+          <span class="clock" id="clock">t 0.00s</span>
+        </div>
+
+        <div class="hud-bottom">
+          <div class="metrics">
+            <div class="sign">@ascii.xmas · 2026</div>
+            <div class="row">
+              <span>rotation <b id="rot">0.00°</b></span>
+              <span class="pipe">│</span>
+              <span>lights <b id="lights">0</b></span>
+              <span class="pipe">│</span>
+              <span>glyphs <b id="letters">0</b></span>
+              <span class="pipe">│</span>
+              <span>props <b id="props">0</b></span>
+            </div>
+          </div>
+          <div class="typing">typing <b id="rate">0</b> fps</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="code" aria-label="source code being executed">
+      <header class="code-head">
+        <span class="live"></span>
+        <span class="file">tree.js</span>
+        <span class="state" id="state">running</span>
+        <span class="keys">space <i>หยุด</i> · R <i>สร้างใหม่</i> · ← → <i>หมุน</i> · L <i>ไฟ</i> · P <i>ของเล่น</i></span>
+        <span class="pct" id="pct">0%</span>
+      </header>
+
+      <div class="code-body" id="codeBody">
+        <ol class="lines" id="lines"></ol>
+      </div>
+
+      <div class="bar"><span id="barFill"></span></div>
+    </section>
+  </main>
+
+  <script src="tree.js"></script>
+</body>
+</html>
